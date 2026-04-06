@@ -19,6 +19,11 @@ Carrot remains highest cumulative product
 Boston generated highest revenue
 Revenue concentrated in top-performing products
 
+## Data Analysis & KPI Development
+
+This stage includes data transformation, KPI calculations, and pivot table analysis used to build the dashboard.
+<img width="1136" height="614" alt="Data Model data-analysis" src="https://github.com/user-attachments/assets/76dd2f4d-32e5-4894-99f6-20d91a26445c" />
+
 🛠 Tools Used
 Cleaning and preparing data
 Using Power Query for transformation
